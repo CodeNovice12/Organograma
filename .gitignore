@@ -1,0 +1,47 @@
+# Ambientes virtuais
+venv/
+env/
+.venv/
+ENV/
+
+# Cache e bytecode do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Configurações de IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Variáveis de ambiente / segredos (nunca versionar credenciais)
+.env
+.env.local
+*.env
+
+# Planilhas de dados reais que não devem ir pro repositório público
+# (o dataset de exemplo, sintético, é o único .xlsx versionado de propósito)
+dados/
+dados_reais/
+*_real.xlsx
+*_producao.xlsx
+
+# Arquivos temporários do Dash/Jupyter
+.ipynb_checkpoints/
+*.pkl
+
+# Build/dist, caso o projeto evolua com empacotamento
+build/
+dist/
+*.egg
